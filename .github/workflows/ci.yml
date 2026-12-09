@@ -21,7 +21,7 @@ jobs:
       - name: Setup Vite+
         uses: voidzero-dev/setup-vp@v1.21.2
         with:
-          version: "1.4.0"
+          version: "1.10.0"
           node-version: "26.12.1"
           cache: true
       - name: Type check
