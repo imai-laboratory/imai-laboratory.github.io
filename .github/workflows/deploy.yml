@@ -24,7 +24,7 @@ jobs:
         uses: voidzero-dev/setup-vp@v1.21.2
         with:
           version: "1.10.0"
-          node-version: "26.12.1"
+          node-version: "26.15.1"
           cache: true
       - name: Build
         run: vp run cached-build
