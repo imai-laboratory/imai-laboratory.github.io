@@ -41,7 +41,7 @@ flowchart LR
     end
 
     subgraph delivery[CI / CD]
-        ci[CI<br/>typecheck + format + build]
+        ci[CI<br/>typecheck + lint + format + build]
         cd[CD<br/>GitHub Pagesへdeploy]
         ci --> cd
     end
@@ -98,7 +98,6 @@ pnpm lefthook install
 vp run typecheck
 vp run cached-build
 vp check
-pnpm format:check
 ```
 
 ## デプロイ

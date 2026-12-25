@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   checks:
-    name: Type, format, and build checks
+    name: Type, lint, format, and build checks
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -26,7 +26,7 @@ jobs:
           cache: true
       - name: Type check
         run: vp run typecheck
-      - name: Format check
-        run: pnpm format:check
+      - name: Lint and format check
+        run: vp check
       - name: Build
         run: vp run cached-build

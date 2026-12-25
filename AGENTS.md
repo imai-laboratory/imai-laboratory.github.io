@@ -57,7 +57,6 @@ Pull Requestの前に次を実行する:
 vp check
 vp run typecheck
 vp run cached-build
-pnpm format:check
 ```
 
 Lefthookはコミット時に型チェックと本番ビルドを実行する。`vp run`経由の型チェックとビルドは、入力が変わっていない場合にVite+のタスクキャッシュを利用する。キャッシュを明示的に削除する場合は `vp cache clean` を実行する。CIでは `pnpm install --frozen-lockfile` で依存関係をインストールする。
