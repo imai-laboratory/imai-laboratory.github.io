@@ -7,7 +7,7 @@
     "dev": "vp dev",
     "build": "vp build",
     "preview": "vp preview",
-    "typecheck": "tsc --runExternalCode --noEmit",
+    "typecheck": "tsc -p tsconfig.vue.json --noEmit --runExternalCode",
     "lint": "vp lint",
     "format": "vp fmt",
     "format:check": "vp fmt --check",
