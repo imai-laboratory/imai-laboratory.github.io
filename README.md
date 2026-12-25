@@ -59,7 +59,7 @@ flowchart LR
 
 ## セットアップ
 
-- Node.js 26.12.1（mise で固定）
+- Node.js と pnpm は `mise.toml` の指定を使用
 - Vite+ (`vp`) と pnpm
 
 Vite+ が未導入なら、macOS/Linux で以下を実行します。
@@ -95,6 +95,7 @@ pnpm lefthook install
 変更の検証:
 
 ```sh
+vp run typecheck
 vp run cached-build
 vp check
 pnpm format:check
