@@ -7,7 +7,7 @@
     "dev": "vp dev",
     "build": "vp build",
     "preview": "vp preview",
-    "typecheck": "vue-tsc --noEmit",
+    "typecheck": "tsc --runExternalCode --noEmit",
     "lint": "vp lint",
     "format": "vp fmt",
     "format:check": "vp fmt --check",
@@ -25,11 +25,11 @@
     "@pandacss/vite": "^2.8.0",
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/content-mapper": "4.0.0-alpha.19",
     "lefthook": "^2.3.3",
-    "typescript": "npm:typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2",
+    "typescript": "7.1.2",
     "vite": "catalog:",
-    "vite-plus": "catalog:",
-    "vue-tsc": "^3.4.4"
+    "vite-plus": "catalog:"
   },
   "devEngines": {
     "packageManager": {
