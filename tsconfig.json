@@ -16,5 +16,15 @@
     "skipLibCheck": true,
     "noEmit": true
   },
+  "contentMappers": [
+    {
+      "package": "@vue/content-mapper",
+      "extensions": [".vue"],
+      "include": ["src/**/*"],
+      "options": {
+        "target": 3.5
+      }
+    }
+  ],
   "include": ["src/**/*.ts", "src/**/*.vue", "vite.config.ts", "panda.config.ts"]
 }
